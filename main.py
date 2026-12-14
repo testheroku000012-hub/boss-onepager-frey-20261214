@@ -3,8 +3,8 @@
 from pathlib import Path
 
 UNSENT_LINE = (
-    "You asked for a one-pager, then commented 'can we expand page "
-    "three?' — there is no page three; that was the point."
+    "You asked for a one-pager, then commented 'can we expand "
+    "page three?' — there is no page three; that was the point."
 )
 
 
